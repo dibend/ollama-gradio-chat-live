@@ -1,1 +1,1 @@
-[🦙 Open the Ollama Gradio chat app 🚀](https://b1bda86e54978a7093.gradio.live)
+[🦙 Open the Ollama Gradio chat app 🚀](https://4c48a857a242689472.gradio.live)
